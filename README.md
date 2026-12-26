@@ -11,4 +11,4 @@
 
 ## 面试题
 
-- [前端面试题](前端面试题/README.md)：按 HTML/CSS、JavaScript、Vue、React、工程化等主题拆成多个 Markdown
+- [前端面试题](前端面试题/README.md)：按 HTML/CSS、JavaScript、Vue、React、工程化等主题拆成多个 Markdown，每个分册不少于 100 题
